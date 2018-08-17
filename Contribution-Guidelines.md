@@ -43,3 +43,16 @@ Thank you for your interest in contributing to [rescuekerala](https://keralaresc
 3. Run Migration if there is any changes in schema.
 
 4. Also check if there is any change is env.sample file.If there is update the .env 
+
+## Importing Database Dump
+1. Ask the #testing channel for the latest dump
+2. Create the database
+3. Follow the instructions
+    ```
+     CREATE ROLE keralarescue
+     ALTER USER keralarescue with SUPERUSER CREATEDB`
+     ALTER USER keralarescue with password 'password'` 
+     Change .env `B_DATABASE_URL="postgres://keralarescue:password@localhost/rescuekerala
+    ```
+4. psql -U postgres rescuekerala < rescuekerala_20180818.sql
+
