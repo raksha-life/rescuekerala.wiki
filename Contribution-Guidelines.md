@@ -14,3 +14,32 @@ Thank you for your interest in contributing to [rescuekerala](https://keralaresc
 3. Also mention the browser, version, OS, 
 4. Adding screenshots, gif etc would make it easier to reproduce.
 
+## Reproducing the issues
+1. if you are not able to reproduce any issues locally, mention in #testing in[slack](https://keralarescue.slack.com/)
+2. to check if the PR submitted fixes the issue 
+   ```
+    ## Testing Pull Requests
+1. Checkout the Pull Request you would like to test by
+      ```
+      git fetch origin pull/ID/head:BRANCHNAME`
+      git checkout BRANCHNAME
+     ```    
+2. Example
+    ```
+    git fetch origin pull/406/head:jaseem  
+    git checkout jaseem1
+    ```
+3. ## Testing Pull Requests
+1. Checkout the Pull Request you would like to test by
+      ```
+      git fetch origin pull/ID/head:BRANCHNAME`
+      git checkout BRANCHNAME
+     ```    
+2. Example
+    ```
+    git fetch origin pull/406/head:jaseem  
+    git checkout jaseem1
+    ```
+3. Run Migration if there is any changes in schema.
+
+4. Also check if there is any change is env.sample file.If there is update the .env 
