@@ -8,7 +8,7 @@ This will create dummy data using lorem ipsum, **just for testing.**
 * Restart app
 
 ### Run as needed:
-> python manage.py loadtestdata <app_name>.<model_name>:<count>
+> python manage.py loadtestdata <app_name>.<model_name>:<#count>
 
 * python3 manage.py loadtestdata mainapp.Volunteer mainapp.Volunteer:20 mainapp.NGO:20 mainapp.Person:20
 
