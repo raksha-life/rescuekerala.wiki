@@ -6,7 +6,7 @@ Thank you for your interest in contributing to [rescuekerala](https://keralaresc
 2. if there is an already reported issue, try to add more details to it
 
 ### How to report a bug
-1.For each bug file a separate issue [here](https://github.com/IEEEKeralaSection/rescuekerala/issues/new)
+1. For each bug file a separate issue [here](https://github.com/IEEEKeralaSection/rescuekerala/issues/new)
 
 ### Other details you should heed
 1. If you have the exact precise step great - you are filing a very useful issue 
