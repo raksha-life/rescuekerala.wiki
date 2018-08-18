@@ -10,8 +10,8 @@ This will create dummy data using lorem ipsum, **just for testing.**
 ### Run as needed:
 > python manage.py loadtestdata <app_name>.<model_name>:<#count>
 
-* python3 manage.py loadtestdata mainapp.Volunteer:20 mainapp.NGO:20 mainapp.Person:20 mainapp.DistrictNeed:20
+* python3 manage.py loadtestdata mainapp.RescueCamp:20 mainapp.DistrictCollection:20 
 
-* python3 manage.py loadtestdata mainapp.RescueCamp:20 mainapp.models:20 mainapp.DistrictCollection:20 
+* python3 manage.py loadtestdata mainapp.Volunteer:20 mainapp.NGO:20 mainapp.Person:20 mainapp.DistrictNeed:20
 
 * python3 manage.py loadtestdata mainapp.DistrictManager:20 mainapp.Contributor:20 mainapp.Request:20
