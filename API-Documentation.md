@@ -42,6 +42,7 @@ gender =(
     }
 }
 ```
+Note: Subsequent authenticated requests are expected to have an `Authorization` header with `JWT <token-string>` as value.
 
 ## Camp List
   * Path: GET `/api/1/camplist/?district=<district-code>`
