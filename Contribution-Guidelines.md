@@ -56,3 +56,5 @@ Thank you for your interest in contributing to [rescuekerala](https://keralaresc
     ```
 4. psql -U postgres rescuekerala < rescuekerala_20180818.sql
 
+## Creating migration files
+If your code changes anything in models.py, you might need to make changes in database schema, or other constraints. To create migrations files, run `python3 manage.py makemigrations --settings=floodrelief.settings` after making your changes. Also make sure to add these files in the commit.
