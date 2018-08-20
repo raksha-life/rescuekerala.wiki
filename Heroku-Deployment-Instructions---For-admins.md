@@ -17,4 +17,5 @@ see if everything is ok with the db
 if yes,
 
 run: git push heroku master
+
 run: heroku run python manage.py migrate
