@@ -4,7 +4,8 @@ Run: heroku login
 
 run: heroku git:remote -a keralarescue
 
-Do a git pull and sync with master
+run: git pull
+(to sync with master)
 
 run python3 manage.py makemigrations
 
