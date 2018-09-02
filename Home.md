@@ -2,6 +2,8 @@
 
 [Contribution Guidelines](https://github.com/IEEEKeralaSection/rescuekerala/wiki/Contribution-Guidelines)
 
+[Using Docker](https://github.com/IEEEKeralaSection/rescuekerala/wiki/Using-Docker)
+
 [Dummy Data Generation](https://github.com/IEEEKeralaSection/rescuekerala/wiki/Create-Dummy-data) (For local testing)
 
 ### Admin
