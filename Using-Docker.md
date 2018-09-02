@@ -13,7 +13,8 @@ These instructions will get you a copy of the Docker project up and running on y
 
 **Note**:- Docker project would start instances of Postgres, Redis and Django web app within the container as is shown below:-
 
-```$ sudo lsof -PiTCP -sTCP:LISTEN
+```
+$ sudo lsof -PiTCP -sTCP:LISTEN
 Password:
 COMMAND     PID       USER   FD   TYPE             DEVICE SIZE/OFF NODE NAME
 com.docke 13352 someuser1    19u  IPv4 0xa1238a8b2787b54b      0t0  TCP *:6379 (LISTEN)
